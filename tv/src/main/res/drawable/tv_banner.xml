@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#101820" />
+    <size
+        android:width="320dp"
+        android:height="180dp" />
+</shape>
